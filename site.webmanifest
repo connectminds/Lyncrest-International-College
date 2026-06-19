@@ -1,0 +1,16 @@
+{
+  "name": "Lyncrest International College",
+  "short_name": "Lyncrest",
+  "description": "Official multinational website for Lyncrest International College.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f2e8",
+  "theme_color": "#0f1d31",
+  "icons": [
+    {
+      "src": "/assets/img/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

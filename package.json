@@ -1,0 +1,16 @@
+{
+  "name": "lyncrest-international-college-website",
+  "version": "1.0.0",
+  "description": "Production-grade website for Lyncrest International College",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "nodemailer": "^6.10.0"
+  }
+}
